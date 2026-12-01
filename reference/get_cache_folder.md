@@ -25,5 +25,5 @@ A character string representing the folder path.
 
 ``` r
 get_cache_folder()
-#> /tmp/Rtmp6B7N2X/td-files
+#> /tmp/RtmpIklwM5/td-files
 ```

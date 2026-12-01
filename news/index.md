@@ -45,6 +45,8 @@
 
 ## Version 1.7.2 (2026-10-13)
 
+CRAN release: 2026-10-23
+
 - added an optional Model Context Protocol (MCP) server that exposes a
   curated set of package functions
   ([`td_get2()`](https://msperlin.github.io/GetTDData/reference/td_get2.md),
@@ -120,15 +122,16 @@ CRAN release: 2026-08-29
 - fixed dead `return(TRUE)` statement in
   [`td_get()`](https://msperlin.github.io/GetTDData/reference/td_get.md)
 - guarded
-  [`covr::in_covr()`](http://covr.r-lib.org/reference/in_covr.md) checks
-  in test suite to prevent test failures when `covr` package is missing
+  [`covr::in_covr()`](https://covr.r-lib.org/reference/in_covr.html)
+  checks in test suite to prevent test failures when `covr` package is
+  missing
 
 ## Version 1.6.0 (2026-06-04)
 
 CRAN release: 2026-06-04
 
 - implemented parallel file downloading using
-  [`curl::multi_download`](https://jeroen.r-universe.dev/curl/reference/multi_download.html)
+  [`curl::multi_download`](https://rdrr.io/pkg/curl/man/multi_download.html)
   to speed up asset fetching
 - implemented safe parallel sheet parsing using socket clusters
   (`makeCluster` and `parLapply`), improving read speed and preventing
