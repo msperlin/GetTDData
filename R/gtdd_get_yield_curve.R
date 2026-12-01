@@ -5,6 +5,7 @@
 #' @return A data frame with information about the yield curve.
 #' @export
 #' @import rvest xml2
+#' @importFrom magrittr %>%
 #'
 #' @examples
 #' \dontrun{
