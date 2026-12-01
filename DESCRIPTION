@@ -12,7 +12,8 @@ Imports: stringr, readxl, utils,
          cli,
          ggplot2,
          tibble,
-         lifecycle
+         lifecycle,
+         magrittr
 License: MIT + file LICENSE
 BugReports: https://github.com/msperlin/GetTDData/issues/
 URL: https://github.com/msperlin/GetTDData/,
